@@ -1,0 +1,14 @@
+# Local exports and temporary files
+*.csv
+*.xlsx
+*.json
+*.log
+*.tmp
+*.bak
+.env
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
